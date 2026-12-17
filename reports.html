@@ -5,20 +5,21 @@
     <link rel="icon" type="image/png" href="./favicon.png?v=5.0">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Intel Reports | Antonio Ruocco Archive</title>
+    <link rel="canonical" href="https://antonioruocco.com/reports.html">
+    <meta name="description" content="Intel Reports: technical analyses of major cyberattacks and vulnerabilities, from Stuxnet and Industroyer to Volt Typhoon and EchoLeak, in English, Italian and Spanish.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://antonioruocco.com/reports.html">
+    <meta property="og:title" content="Intel Reports | Antonio Ruocco Archive">
+    <meta property="og:description" content="Intel Reports: technical analyses of major cyberattacks and vulnerabilities, from Stuxnet and Industroyer to Volt Typhoon and EchoLeak, in English, Italian and Spanish.">
+    <meta property="og:image" content="https://antonioruocco.com/img/social-preview.png?v=2.0">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="reports.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 </head>
 
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9JXHKYVNES"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9JXHKYVNES');
-</script>
+<!-- Google Analytics: caricato solo dopo il consenso del visitatore (vedi consent.js e privacy.html) -->
+<script src="consent.js" defer></script>
 
     
 <body class="reports-page">
@@ -580,5 +581,20 @@
 </div>
 
     <script src="reports.js"></script>
+    <script>
+        // Orologio del footer in UTC (prima era una data fissa)
+        (function () {
+            var el = document.querySelector('.reports-footer .timestamp');
+            if (!el) return;
+            function pad(n) { return String(n).padStart(2, '0'); }
+            function tick() {
+                var d = new Date();
+                el.textContent = d.getUTCFullYear() + '.' + pad(d.getUTCMonth() + 1) + '.' + pad(d.getUTCDate()) +
+                    '_' + pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()) + '_UTC';
+            }
+            tick();
+            setInterval(tick, 30000);
+        })();
+    </script>
 </body>
 </html>
