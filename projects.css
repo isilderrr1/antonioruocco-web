@@ -275,6 +275,193 @@ html, body {
 .lock-overlay i { font-size: 2rem; margin-bottom: 10px; }
 .status-dot.grey { background: #222; box-shadow: none; }
 
+/* --- FEATURED BUILD (NeuralForge) --- */
+.featured-build {
+    position: relative;
+    background: linear-gradient(180deg, rgba(0, 255, 65, 0.05) 0%, rgba(10, 10, 10, 0.9) 40%);
+    border: 1px solid rgba(0, 255, 65, 0.45);
+    border-top: 4px solid #00ff41;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 25px rgba(0, 255, 65, 0.08), inset 0 0 40px rgba(0, 255, 65, 0.03);
+}
+
+.featured-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.featured-badge {
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #000;
+    background: #00ff41;
+    padding: 4px 10px;
+    box-shadow: 0 0 12px rgba(0, 255, 65, 0.5);
+}
+
+.featured-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr);
+    gap: 35px;
+}
+
+.featured-title {
+    margin: 0 0 6px 0;
+    font-size: 2rem;
+    letter-spacing: 4px;
+    color: #00ff41;
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.45);
+}
+
+.featured-tagline {
+    color: #fff;
+    font-size: 0.95rem;
+    margin: 0 0 18px 0;
+}
+
+.featured-build .project-desc { color: #a0a0a0; font-size: 0.9rem; flex: none; }
+
+.pipeline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 22px 0;
+    font-size: 0.68rem;
+}
+
+.pipeline span {
+    color: #0088ff;
+    border: 1px solid rgba(0, 136, 255, 0.4);
+    background: rgba(0, 136, 255, 0.06);
+    padding: 3px 8px;
+}
+
+.pipe-arrow { color: #333; font-style: normal; }
+
+.featured-modules {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.featured-modules li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 9px;
+    color: #888;
+    font-size: 0.82rem;
+    line-height: 1.55;
+}
+
+.featured-modules li::before {
+    content: ">>";
+    position: absolute;
+    left: 0;
+    color: #00ff41;
+    font-weight: bold;
+}
+
+.featured-modules b { color: #e0e0e0; margin-right: 6px; }
+
+.featured-why {
+    border-left: 2px solid #00ff41;
+    padding: 8px 12px;
+    margin: 0;
+    background: rgba(0, 255, 65, 0.04);
+    color: #aaa;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.why-label { color: #00ff41; font-weight: bold; }
+
+.featured-side {
+    display: flex;
+    flex-direction: column;
+}
+
+.validation-box {
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid #1f1f1f;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    font-family: 'Courier New', monospace;
+}
+
+.vb-title {
+    color: #00ff41;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+    border-bottom: 1px dashed #222;
+}
+
+.validation-box dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 7px 14px;
+    margin: 0;
+    font-size: 0.78rem;
+}
+
+.validation-box dt { color: #555; }
+.validation-box dd { margin: 0; color: #ddd; text-align: right; }
+.validation-box dd.hl { color: #00ff41; font-weight: bold; }
+
+.featured-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.featured-actions .github-btn { margin-top: 0; }
+
+.demo-btn {
+    display: block;
+    text-align: center;
+    padding: 10px 20px;
+    border: 1px solid #0088ff;
+    color: #0088ff;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.demo-btn:hover {
+    background: #0088ff;
+    color: #000;
+}
+
+.t-stars { color: #ffcc00; font-weight: bold; }
+
+/* Telemetria: etichetta e valore restano insieme e vanno a capo come blocco unico */
+.repo-stats { flex-wrap: wrap; row-gap: 4px; }
+.t-pair { white-space: nowrap; }
+
+@media (max-width: 900px) {
+    .featured-body { grid-template-columns: 1fr; }
+    .featured-build { padding: 22px; }
+    .featured-title { font-size: 1.6rem; }
+}
+
+@media (max-width: 768px) {
+    .terminal-title { font-size: 1.05rem; overflow-wrap: anywhere; }
+}
+
+@media (max-width: 480px) {
+    .featured-actions { grid-template-columns: 1fr; }
+    .featured-header { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
+
 /* Animations & Media Queries */
 @keyframes scanline-move { 0% { top: 0; } 100% { top: 100%; } }
 @keyframes blink-cursor { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }

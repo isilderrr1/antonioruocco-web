@@ -43,6 +43,82 @@
     <main class="projects-page">
         <div class="container">
             <h2 class="terminal-title">REPOSITORY://PROJECT_RESOURCES</h2>
+
+            <!-- ===== FEATURED BUILD: NEURALFORGE ===== -->
+            <section class="featured-build" aria-label="Featured project: NeuralForge">
+                <div class="featured-header">
+                    <span class="featured-badge"><i class="fas fa-bolt"></i> FEATURED_BUILD</span>
+                    <span class="project-id">ID: 000 // FLAGSHIP</span>
+                </div>
+
+                <div class="featured-body">
+                    <div class="featured-main">
+                        <h3 class="featured-title">NEURALFORGE</h3>
+                        <p class="featured-tagline">&gt; Local-first LLM fine-tuning platform for consumer GPUs.</p>
+
+                        <p class="project-desc">A full-stack web app that turns LLM fine-tuning into a guided workflow: pick a base model from Hugging Face, import your own documents, train with QLoRA while watching live metrics, compare the base and fine-tuned model side by side, then export to GGUF for Ollama, LM Studio or llama.cpp. The entire pipeline runs on your own machine: no telemetry, no API keys, no data leaving your hardware.</p>
+
+                        <div class="pipeline" aria-label="Pipeline">
+                            <span>HF_MODEL</span><i class="pipe-arrow">&rarr;</i>
+                            <span>DATASET</span><i class="pipe-arrow">&rarr;</i>
+                            <span>QLoRA_TRAIN</span><i class="pipe-arrow">&rarr;</i>
+                            <span>LIVE_MONITOR</span><i class="pipe-arrow">&rarr;</i>
+                            <span>COMPARE</span><i class="pipe-arrow">&rarr;</i>
+                            <span>GGUF_EXPORT</span>
+                        </div>
+
+                        <ul class="featured-modules">
+                            <li><b>DATASET_ENGINE</b> PDF, DOCX, CSV, TXT, JSON and JSONL converted to Alpaca format, with chunking and deduplication in a 3-step wizard.</li>
+                            <li><b>TRAINING_ENGINE</b> Custom PyTorch loop: 4-bit QLoRA, AdamW8bit, cosine warmup, gradient checkpointing, cancel-safe jobs.</li>
+                            <li><b>LIVE_MONITOR</b> Loss, learning rate, VRAM and throughput streamed to the browser over WebSocket.</li>
+                            <li><b>INFERENCE_PLAYGROUND</b> Base vs fine-tuned answers side by side, with an LRU model cache.</li>
+                            <li><b>GGUF_EXPORT</b> One-click Q4_K_M, Q5_K_M, Q8_0, Q3_K_M or F16 through llama.cpp.</li>
+                            <li><b>SYSTEM_AWARENESS</b> Detects the GPU and suggests a training config that fits the available VRAM.</li>
+                        </ul>
+
+                        <p class="featured-why"><span class="why-label">WHY_LOCAL_FIRST:</span> sensitive data such as internal documents or security logs never leaves the premises. It is the same data-sovereignty constraint that on-prem SOC tooling and GDPR impose.</p>
+                    </div>
+
+                    <aside class="featured-side">
+                        <div class="validation-box">
+                            <div class="vb-title"><i class="fas fa-check-circle"></i> VALIDATION_RUN.log</div>
+                            <dl>
+                                <dt>GPU</dt><dd>RTX 4070 &middot; 12 GB</dd>
+                                <dt>BASE_MODEL</dt><dd>Qwen2.5-1.5B-Instruct</dd>
+                                <dt>DATASET</dt><dd>123 hand-written Q&amp;A</dd>
+                                <dt>STRATEGY</dt><dd>QLoRA &middot; r=32 &middot; 3 epochs</dd>
+                                <dt>TRAIN_TIME</dt><dd class="hl">1m 38s</dd>
+                                <dt>PEAK_VRAM</dt><dd class="hl">~3.9 GB</dd>
+                                <dt>FINAL_LOSS</dt><dd>2.09</dd>
+                                <dt>UNIT_TESTS</dt><dd class="hl">408+</dd>
+                            </dl>
+                        </div>
+
+                        <div class="repo-stats" data-repo="isilderrr1/NeuralForge">
+                            <span class="stat-loading">ESTABLISHING_UPLINK...</span>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>#PYTHON</span>
+                            <span>#FASTAPI</span>
+                            <span>#PYTORCH</span>
+                            <span>#QLoRA</span>
+                            <span>#REACT_19</span>
+                            <span>#GGUF</span>
+                            <span>#MIT_LICENSE</span>
+                        </div>
+
+                        <div class="featured-actions">
+                            <a href="https://github.com/isilderrr1/NeuralForge" target="_blank" rel="noopener noreferrer" class="github-btn">
+                                <i class="fab fa-github"></i> ACCESS_REPOSITORY
+                            </a>
+                            <a href="https://youtu.be/sem7k0spFh4" target="_blank" rel="noopener noreferrer" class="demo-btn">
+                                <i class="fab fa-youtube"></i> WATCH_DEMO
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </section>
             
             <div class="projects-grid">
                 <div class="project-card">
@@ -76,7 +152,7 @@
                     </div>
                     <div class="project-content">
                         <h3 class="decrypt-effect" data-value="ANTONIORUOCCO-WEB">ANTONIORUOCCO-WEB</h3>
-                        <p class="project-desc">Full-stack cyber-portfolio engineered as a SOC dashboard. A Node.js and MongoDB backend powers an interactive "Cyber Range" for real-time SQLi and SSH simulations. The frontend features a custom terminal emulator **driven by WINTERMUTE—a context-aware SOC AI agent powered by Google Gemini 2.0 Flash—**alongside live threat intel feeds and a dynamic Intelligence Archive wrapped in a mobile-first HUD UI.</p>
+                        <p class="project-desc">Full-stack cyber-portfolio engineered as a SOC dashboard. A Node.js and MongoDB backend powers an interactive "Cyber Range" for real-time SQLi, SSH brute-force and forensics simulations, and WINTERMUTE, a SOC-persona AI terminal running an open-weight LLM (gpt-oss-20b) on Groq. Threat-intel feeds are ingested server-side with caching. Hardened following the OWASP Top 10 for LLM Applications: input validation, per-IP rate limiting and a daily token budget, CORS allow-list, and model output rendered as text only.</p>
                         
                         <div class="repo-stats" data-repo="isilderrr1/antonioruocco-web">
                             <span class="stat-loading">ESTABLISHING_UPLINK...</span>
@@ -87,6 +163,8 @@
                             <span>#MONGODB</span>
                             <span>#VANILLA_JS</span>
                             <span>#CYBER_RANGE</span>
+                            <span>#GROQ_LLM</span>
+                            <span>#OWASP_LLM</span>
                         </div>
                         <a href="https://github.com/isilderrr1/antonioruocco-web" target="_blank" class="github-btn">
                             <i class="fab fa-github"></i> <span class="decrypt-effect" data-value="ACCESS_REPOSITORY">ACCESS_REPOSITORY</span>
@@ -150,7 +228,7 @@
         <span class="project-id">ID: 005</span>
     </div>
     <div class="project-content">
-        <h3 class="decrypt-effect" data-value="redteam-gpt">ShardLock</h3> 
+        <h3 class="decrypt-effect" data-value="SHARDLOCK">SHARDLOCK</h3> 
         <p class="project-desc">ShardLock is a high-security, cross-platform CLI tool designed to eliminate single points of failure in data storage. It combines AES-256-GCM authenticated encryption with Shamir's Secret Sharing (SSS) to fragment the decryption key into multiple mathematical shards.</p>
         
         <div class="repo-stats" data-repo="isilderrr1/ShardLock">

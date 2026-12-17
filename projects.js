@@ -19,17 +19,34 @@ document.addEventListener('DOMContentLoaded', () => {
             const lastUpdate = new Date(data.pushed_at);
             const timeAgo = calculateTimeAgo(lastUpdate);
 
-            // Iniezione dati nell'HTML
-            display.innerHTML = `
-                <span class="t-label">LANG:</span> <span class="t-val">${mainLanguage}</span>
-                <span class="t-separator"> // </span>
-                <span class="t-label">LAST_COMMIT:</span> <span class="t-val">${timeAgo}</span>
-            `;
+            // Iniezione dati nell'HTML (costruiti come nodi: i dati esterni non vengono mai interpretati come HTML)
+            display.textContent = '';
+            const parts = [
+                ['LANG:', mainLanguage, 't-val'],
+                ['LAST_COMMIT:', timeAgo, 't-val'],
+                ['STARS:', `\u2605 ${data.stargazers_count ?? 0}`, 't-stars']
+            ];
+            parts.forEach(([label, value, cls], i) => {
+                if (i > 0) display.appendChild(makeSpan('t-separator', '//'));
+                const pair = makeSpan('t-pair', '');
+                pair.appendChild(makeSpan('t-label', label));
+                pair.appendChild(document.createTextNode(' '));
+                pair.appendChild(makeSpan(cls, String(value)));
+                display.appendChild(pair);
+            });
         } catch (error) {
             // Fallback se l'API non risponde
-            display.innerHTML = `<span class="t-error">[ TELEMETRY_OFFLINE_OR_RATE_LIMITED ]</span>`;
+            display.textContent = '';
+            display.appendChild(makeSpan('t-error', '[ TELEMETRY_OFFLINE_OR_RATE_LIMITED ]'));
         }
     });
+
+    function makeSpan(cls, text) {
+        const s = document.createElement('span');
+        s.className = cls;
+        s.textContent = text;
+        return s;
+    }
 
     // Funzione per formattare la data in stile "3 DAYS AGO"
     function calculateTimeAgo(date) {

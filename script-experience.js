@@ -5,45 +5,45 @@ document.addEventListener('DOMContentLoaded', function() {
             exit: "EXIT",
             at: "@",
             exp1: {
-                title: "Front Desk Agent",
-                company: "Royal Continental Hotel",
+                title: "Front Desk & Night Shift Supervisor",
+                company: "Royal Continental Hotel (Naples)",
                 details: [
-                    "Identity & Access Management: responsible for guest identity verification and secure data handling.",
-                    "Crisis Management: primary point of contact for operational anomalies and security during night shifts.",
-                    "Systems Administration: daily utilization of Protel PMS for financial reconciliation and resource allocation."
+                    "IT Reference (night shift): ticket handling, troubleshooting of management systems and network, autonomous recovery of critical services with no escalation available.",
+                    "Operational Continuity: real-time incident handling and prioritisation under pressure in a 24/7 property.",
+                    "Data Protection: secure handling of guest identity data (GDPR); daily use of Protel PMS for financial reconciliation."
                 ]
             },
             exp2: {
                 title: "Gaming Inspector",
-                company: "Casino St. Moritz",
+                company: "Casino St. Moritz (Switzerland)",
                 details: [
-                    "Real-time Monitoring: supervised high-profile gaming operations to ensure integrity and fraud prevention.",
-                    "Regulatory Compliance: guaranteed 100% adherence to international gaming laws and security protocols.",
-                    "Incident Response: mediated high-stakes disputes and anomalies, maintaining operational continuity."
+                    "Fraud Prevention: real-time monitoring of anomalous behaviour in a high-risk, heavily regulated environment.",
+                    "Regulatory Compliance: enforcement of gaming regulations, anti-money-laundering requirements and internal control procedures.",
+                    "Anomaly Detection: pattern recognition and rapid risk assessment, the same analytical logic I now apply to threat hunting."
                 ]
             },
             exp3: {
                 title: "Senior Croupier",
-                company: "Dragonara Casino",
+                company: "Dragonara Casino (Malta)",
                 details: [
-                    "Asset Protection: managed high-volume financial transactions with zero-margin for error.",
-                    "Access Control: monitored table-level security and enforced strict procedural integrity."
+                    "Procedural Control: high-pressure table management with strict procedures and constant vigilance for irregularities.",
+                    "Asset Protection: accurate handling of high-volume cash and chip transactions."
                 ]
             },
             exp4: {
                 title: "Logistics Manager",
-                company: "Newlat s.p.a.",
+                company: "Newlat Food S.p.A.",
                 details: [
-                    "Supply Chain Security: managed end-to-end distribution logistics and warehouse integrity.",
-                    "Resource Optimization: coordinated distribution networks and inventory data management."
+                    "Supply Chain: managed end-to-end distribution logistics and warehouse integrity.",
+                    "Inventory Data: coordinated commercial distribution networks and inventory data management."
                 ]
             },
             exp5: {
                 title: "Croupier",
-                company: "Opera House Casino",
+                company: "Opera House Casino (UK)",
                 details: [
-                    "Operational Security: maintained strict table security in an international fast-paced environment.",
-                    "Financial Integrity: expert management of payout accuracy and procedural compliance."
+                    "Operational Security: table operations with strict procedural security in a fast-paced international environment.",
+                    "Financial Integrity: payout accuracy across Roulette, Blackjack and Poker."
                 ]
             }
         },
@@ -52,45 +52,45 @@ document.addEventListener('DOMContentLoaded', function() {
             exit: "ESCI",
             at: "@",
             exp1: {
-                title: "Front Desk Agent",
-                company: "Royal Continental Hotel",
+                title: "Front Desk & Responsabile Turno Notturno",
+                company: "Royal Continental Hotel (Napoli)",
                 details: [
-                    "Identity & Access Management: verifica identità ospiti e gestione sicura dei dati (GDPR).",
-                    "Crisis Management: punto di contatto per anomalie operative e sicurezza durante i turni notturni.",
-                    "Systems Administration: utilizzo quotidiano di Protel PMS per riconciliazione finanziaria."
+                    "Riferimento IT (turno notturno): gestione ticket, troubleshooting di sistemi gestionali e rete, ripristino in autonomia di servizi critici senza possibilità di escalation.",
+                    "Continuità Operativa: gestione degli incidenti in tempo reale e prioritizzazione sotto pressione in una struttura attiva 24/7.",
+                    "Protezione dei Dati: gestione sicura dei dati identificativi degli ospiti (GDPR); uso quotidiano di Protel PMS per la riconciliazione finanziaria."
                 ]
             },
             exp2: {
                 title: "Ispettore di Gioco",
-                company: "Casino St. Moritz",
+                company: "Casino St. Moritz (Svizzera)",
                 details: [
-                    "Monitoraggio Real-time: supervisione operazioni ad alto profilo per prevenzione frodi e integrità.",
-                    "Regulatory Compliance: garanzia di totale aderenza alle leggi internazionali e protocolli interni.",
-                    "Incident Response: mediazione di dispute critiche e anomalie, garantendo la continuità operativa."
+                    "Prevenzione Frodi: monitoraggio in tempo reale di comportamenti anomali in un ambiente ad alto rischio e fortemente regolamentato.",
+                    "Conformità Normativa: applicazione delle norme sul gioco, degli obblighi antiriciclaggio e delle procedure di controllo interno.",
+                    "Rilevamento Anomalie: riconoscimento di pattern e valutazione rapida del rischio, la stessa logica analitica che oggi applico al threat hunting."
                 ]
             },
             exp3: {
                 title: "Croupier Senior",
-                company: "Dragonara Casino",
+                company: "Dragonara Casino (Malta)",
                 details: [
-                    "Asset Protection: gestione di transazioni finanziarie ad alto volume con margine di errore zero.",
-                    "Access Control: monitoraggio sicurezza del tavolo e integrità procedurale."
+                    "Controllo Procedurale: gestione dei tavoli ad alta pressione con procedure rigorose e vigilanza costante sulle irregolarità.",
+                    "Protezione degli Asset: gestione accurata di transazioni in contanti e fiche ad alto volume."
                 ]
             },
             exp4: {
-                title: "Logistic Manager",
-                company: "Newlat s.p.a.",
+                title: "Logistics Manager",
+                company: "Newlat Food S.p.A.",
                 details: [
-                    "Supply Chain Security: gestione logistica della distribuzione e integrità del magazzino.",
-                    "Ottimizzazione Risorse: coordinamento reti distributive e gestione dati inventariali."
+                    "Supply Chain: gestione end-to-end della logistica distributiva e dell'integrità del magazzino.",
+                    "Dati di Inventario: coordinamento delle reti di distribuzione commerciale e gestione dei dati inventariali."
                 ]
             },
             exp5: {
                 title: "Croupier",
-                company: "Opera House Casino",
+                company: "Opera House Casino (UK)",
                 details: [
-                    "Sicurezza Operativa: mantenimento della sicurezza dei tavoli in ambiente internazionale dinamico.",
-                    "Integrità Finanziaria: gestione esperta dei pagamenti e conformità procedurale."
+                    "Sicurezza Operativa: gestione dei tavoli con rigorosa sicurezza procedurale in un ambiente internazionale dinamico.",
+                    "Integrità Finanziaria: precisione nei pagamenti a Roulette, Blackjack e Poker."
                 ]
             }
         },
@@ -99,45 +99,45 @@ document.addEventListener('DOMContentLoaded', function() {
             exit: "SALIR",
             at: "@",
             exp1: {
-                title: "Agente de Recepción",
-                company: "Royal Continental Hotel",
+                title: "Recepción & Responsable del Turno de Noche",
+                company: "Royal Continental Hotel (Nápoles)",
                 details: [
-                    "Identity & Access Management: verificación de identidad y manejo seguro de datos sensibles.",
-                    "Crisis Management: contacto principal para anomalías operativas y seguridad en turnos nocturnos.",
-                    "Systems Administration: uso diario de Protel PMS para reconciliación financiera."
+                    "Referente IT (turno de noche): gestión de tickets, resolución de incidencias en sistemas de gestión y red, recuperación autónoma de servicios críticos sin posibilidad de escalado.",
+                    "Continuidad Operativa: gestión de incidentes en tiempo real y priorización bajo presión en una estructura activa 24/7.",
+                    "Protección de Datos: manejo seguro de los datos de identidad de los huéspedes (RGPD); uso diario de Protel PMS para la conciliación financiera."
                 ]
             },
             exp2: {
                 title: "Inspector de Juego",
-                company: "Casino St. Moritz",
+                company: "Casino St. Moritz (Suiza)",
                 details: [
-                    "Monitoreo Real-time: supervisión de operaciones de alto perfil para prevención de fraudes.",
-                    "Regulatory Compliance: garantía de cumplimiento de leyes internacionales y protocolos de seguridad.",
-                    "Incident Response: mediación en disputas críticas, manteniendo la continuidad operativa."
+                    "Prevención de Fraude: monitorización en tiempo real de comportamientos anómalos en un entorno de alto riesgo y fuertemente regulado.",
+                    "Cumplimiento Normativo: aplicación de la normativa de juego, de las obligaciones contra el blanqueo de capitales y de los procedimientos de control interno.",
+                    "Detección de Anomalías: reconocimiento de patrones y evaluación rápida del riesgo, la misma lógica analítica que hoy aplico al threat hunting."
                 ]
             },
             exp3: {
                 title: "Crupier Senior",
-                company: "Dragonara Casino",
+                company: "Dragonara Casino (Malta)",
                 details: [
-                    "Asset Protection: gestión de transacciones financieras de alto volumen sin margen de error.",
-                    "Access Control: monitoreo de seguridad en mesa e integridad procesal."
+                    "Control Procedimental: gestión de mesas bajo alta presión con procedimientos estrictos y vigilancia constante de irregularidades.",
+                    "Protección de Activos: manejo preciso de transacciones de efectivo y fichas de alto volumen."
                 ]
             },
             exp4: {
                 title: "Gerente de Logística",
-                company: "Newlat s.p.a.",
+                company: "Newlat Food S.p.A.",
                 details: [
-                    "Supply Chain Security: gestión logística de distribución e integridad de almacén.",
-                    "Optimización de Recursos: coordinación de redes de distribución y gestión de inventarios."
+                    "Cadena de Suministro: gestión integral de la logística de distribución y de la integridad del almacén.",
+                    "Datos de Inventario: coordinación de las redes de distribución comercial y gestión de los datos de inventario."
                 ]
             },
             exp5: {
                 title: "Crupier",
-                company: "Opera House Casino",
+                company: "Opera House Casino (Reino Unido)",
                 details: [
-                    "Seguridad Operativa: mantenimiento de seguridad en mesas en un entorno internacional dinámico.",
-                    "Integridad Financiera: gestión experta de pagos y cumplimiento de procedimientos."
+                    "Seguridad Operativa: gestión de mesas con estricta seguridad procedimental en un entorno internacional dinámico.",
+                    "Integridad Financiera: precisión en los pagos de Ruleta, Blackjack y Póker."
                 ]
             }
         }
