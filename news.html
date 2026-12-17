@@ -100,112 +100,92 @@
     </footer>
 
 <script>
-// --- 1. CONFIGURAZIONE NEWS (TRIPLO PROXY BLINDATO + CACHE) ---
-
-async function fetchXmlDaProxy(targetUrl) {
-    // Lista di 3 proxy diversi. Se uno è bloccato dal tuo provider, passa al successivo.
-    const proxies = [
-        'https://api.codetabs.com/v1/proxy?quest=',
-        'https://api.allorigins.win/raw?url=',
-        'https://thingproxy.freeboard.io/fetch/'
-    ];
-
-    for (let proxy of proxies) {
-        try {
-            const response = await fetch(`${proxy}${encodeURIComponent(targetUrl)}`);
-            if (!response.ok) continue; 
-            return await response.text(); // Restituisce l'XML puro
-        } catch (e) {
-            console.warn(`Proxy fallito: ${proxy}. Passaggio alla rete di emergenza...`);
-        }
-    }
-    throw new Error("Firewall di rete troppo restrittivo: tutti i proxy bloccati.");
-}
+// --- 1. CONFIGURAZIONE NEWS (feed letti dal backend: niente proxy di terze parti) ---
+const NEWS_BACKEND = (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")
+    ? "http://localhost:3000"
+    : "https://antonio-cyber-backend.onrender.com";
 
 async function fetchMultiNews() {
     const container = document.getElementById('news-feed');
     if (!container) return;
 
-    const cacheKey = "cyber_news_cache";
-    const cacheTimeKey = "cyber_news_time";
-    const cachedNews = sessionStorage.getItem(cacheKey);
-    const cacheTime = sessionStorage.getItem(cacheTimeKey);
-
-    if (cachedNews && cacheTime && (Date.now() - parseInt(cacheTime) < 300000)) {
-        disegnaCardNews(JSON.parse(cachedNews), container);
-        return;
-    }
-
-    const sources = [
-        { name: 'CS360', url: 'https://www.cybersecurity360.it/feed/' },
-        { name: 'THN_GLOBAL', url: 'https://feeds.feedburner.com/TheHackersNews' }
-    ];
+    const cacheKey = "cyber_news_cache_v2";
+    const cacheTimeKey = "cyber_news_time_v2";
+    try {
+        const cachedNews = sessionStorage.getItem(cacheKey);
+        const cacheTime = sessionStorage.getItem(cacheTimeKey);
+        if (cachedNews && cacheTime && (Date.now() - parseInt(cacheTime, 10) < 300000)) {
+            disegnaCardNews(JSON.parse(cachedNews), container);
+            return;
+        }
+    } catch (e) { /* sessionStorage non disponibile: si va in rete */ }
 
     try {
-        const requests = sources.map(async (source) => {
-            try {
-                const xmlText = await fetchXmlDaProxy(source.url);
-                
-                const parser = new DOMParser();
-                const xmlDoc = parser.parseFromString(xmlText, "text/xml");
-                const items = xmlDoc.querySelectorAll("item");
-
-                let results = [];
-                Array.from(items).slice(0, 10).forEach(item => {
-                    const title = item.querySelector("title")?.textContent || "Senza Titolo";
-                    const link = item.querySelector("link")?.textContent || "#";
-                    const pubDate = item.querySelector("pubDate")?.textContent || new Date().toISOString();
-                    const description = item.querySelector("description")?.textContent || "";
-                    
-                    const cleanDesc = description.replace(/<\/?[^>]+(>|$)/g, "").substring(0, 120);
-
-                    results.push({
-                        title,
-                        link,
-                        description: cleanDesc,
-                        pubDate: new Date(pubDate).getTime(),
-                        sourceName: source.name
-                    });
-                });
-                return results;
-            } catch (err) {
-                console.warn(`Errore fetch per ${source.name}: Probabile blocco DNS locale.`);
-                return []; 
-            }
-        });
-
-        const allResults = await Promise.all(requests);
-        const articles = allResults.flat().sort((a, b) => b.pubDate - a.pubDate);
-
+        const response = await fetch(`${NEWS_BACKEND}/api/news`);
+        const data = await response.json();
+        const articles = Array.isArray(data.articles) ? data.articles : [];
         if (articles.length > 0) {
-            sessionStorage.setItem(cacheKey, JSON.stringify(articles));
-            sessionStorage.setItem(cacheTimeKey, Date.now().toString());
+            try {
+                sessionStorage.setItem(cacheKey, JSON.stringify(articles));
+                sessionStorage.setItem(cacheTimeKey, Date.now().toString());
+            } catch (e) { /* ignora */ }
             disegnaCardNews(articles, container);
         } else {
-            container.innerHTML = '<div class="error-text">FIREWALL_BLOCK: NO_INTEL_RECORDS_FOUND</div>';
+            mostraErroreNews(container, 'FIREWALL_BLOCK: NO_INTEL_RECORDS_FOUND');
         }
     } catch (error) {
-        console.error("Errore critico modulo News:", error);
-        container.innerHTML = '<div class="error-text">CONNECTION_FAILED: CHECK_DNS_BLOCK</div>';
+        console.error("Errore modulo News:", error);
+        mostraErroreNews(container, 'CONNECTION_FAILED: INTEL_SERVER_UNREACHABLE');
     }
 }
 
+function mostraErroreNews(container, msg) {
+    container.textContent = '';
+    const div = document.createElement('div');
+    div.className = 'error-text';
+    div.textContent = msg;
+    container.appendChild(div);
+}
+
+function linkSicuro(href) {
+    try {
+        const u = new URL(href);
+        return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#';
+    } catch (e) { return '#'; }
+}
+
+// Ogni campo che arriva dai feed va in textContent: nessun HTML esterno viene interpretato.
 function disegnaCardNews(articles, container) {
-    container.innerHTML = ''; 
-    articles.forEach(item => { 
+    container.textContent = '';
+    articles.forEach(item => {
         const article = document.createElement('article');
         article.className = 'intel-card';
-        const categoryClass = item.sourceName === 'THN_GLOBAL' ? 'gold' : 'red';
-        
-        article.innerHTML = `
-            <div class="card-edge"></div>
-            <div class="intel-content">
-                <span class="category ${categoryClass}">${item.sourceName}</span>
-                <h3>${item.title}</h3>
-                <p>${item.description}...</p>
-                <a href="${item.link}" target="_blank" class="read-link">DECRYPT_REPORT ></a>
-            </div>
-        `;
+
+        const edge = document.createElement('div');
+        edge.className = 'card-edge';
+
+        const content = document.createElement('div');
+        content.className = 'intel-content';
+
+        const cat = document.createElement('span');
+        cat.className = 'category ' + (item.sourceName === 'THN_GLOBAL' ? 'gold' : 'red');
+        cat.textContent = item.sourceName;
+
+        const h3 = document.createElement('h3');
+        h3.textContent = item.title;
+
+        const p = document.createElement('p');
+        p.textContent = `${item.description}...`;
+
+        const a = document.createElement('a');
+        a.href = linkSicuro(item.link);
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.className = 'read-link';
+        a.textContent = 'DECRYPT_REPORT >';
+
+        content.append(cat, h3, p, a);
+        article.append(edge, content);
         container.appendChild(article);
     });
 }

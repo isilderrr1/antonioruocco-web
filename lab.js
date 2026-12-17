@@ -15,6 +15,11 @@ const loadFill = document.getElementById('load-fill');
 // URL del tuo backend su Render
 const BACKEND_URL = 'https://antonio-cyber-backend.onrender.com/api/terminal';
 
+// Tutto ciò che arriva dall'utente o dal server viene mostrato come testo, non come HTML
+function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
 const missionData = {
     bruteforce: {
         title: "SSH_BRUTE_FORCE_LAB",
@@ -66,7 +71,7 @@ async function notifyBackend(cmd, module) {
         
         // Stampa log del server nel terminale (colore grigio corsivo)
         if (data.output) {
-            printToTerm(`<span style="color:#888; font-style: italic;">${data.output}</span>`);
+            printToTerm(`<span style="color:#888; font-style: italic;">${escapeHtml(data.output)}</span>`);
         }
         
         // Aggiorna il Monitor e la Load Bar con i dati del database
@@ -110,7 +115,7 @@ userInput.addEventListener('keydown', function(e) {
 });
 
 function processCommand(cmd) {
-    history.innerHTML += `<div><span style="color:#bc13fe">root@vault:~#</span> ${cmd}</div>`;
+    history.innerHTML += `<div><span style="color:#bc13fe">root@vault:~#</span> ${escapeHtml(cmd)}</div>`;
 
     // COMANDO EXIT
     if (cmd === "exit" || cmd === "quit") {

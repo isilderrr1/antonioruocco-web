@@ -229,8 +229,9 @@ document.addEventListener('keypress', async function (e) {
             const pAI = document.createElement('p');
             pAI.style.color = "#00ff41"; 
             
-            const formattedResponse = data.response.replace(/\n/g, '<br>');
-            pAI.innerHTML = `> ${formattedResponse}`;
+            // textContent: la risposta dell'LLM non viene mai interpretata come HTML
+            pAI.style.whiteSpace = "pre-line";
+            pAI.textContent = `> ${data.response || "[ NO_DATA ]"}`;
             
             output.appendChild(pAI);
 
