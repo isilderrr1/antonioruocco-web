@@ -37,7 +37,31 @@ const translations = {
         case14_title: "XZ UTILS BACKDOOR",
         case14_summary: "The sophisticated multi-year social engineering attack to backdoor the Linux SSH.",
         case15_title: "POST-QUANTUM TRANSITION",
-        case15_summary: "Technical report on Harvest Now, Decrypt Later (HNDL) strategy and PQC migration."
+        case15_summary: "Technical report on Harvest Now, Decrypt Later (HNDL) strategy and PQC migration.",
+        case16_title: "UKRAINE GRID ATTACK 2015",
+        case16_summary: "First confirmed cyberattack to black out a power grid: remote attackers opened substation breakers by hand.",
+        case17_title: "INDUSTROYER / CRASHOVERRIDE",
+        case17_summary: "First malware framework built to speak power-grid protocols and operate substation breakers on its own.",
+        case18_title: "TRITON / TRISIS",
+        case18_summary: "The first malware built to tamper with industrial safety systems, the controllers that prevent explosions.",
+        case19_title: "NOTPETYA",
+        case19_summary: "A destructive wiper disguised as ransomware, delivered through a Ukrainian accounting software update.",
+        case20_title: "VIASAT KA-SAT / ACIDRAIN",
+        case20_summary: "Satellite-modem wiper launched on day one of the invasion of Ukraine; the collateral damage reached European wind farms.",
+        case21_title: "VOLT TYPHOON",
+        case21_summary: "China-backed actor hiding inside US critical infrastructure with built-in tools, positioned to disrupt it in a crisis.",
+        case22_title: "SALT TYPHOON",
+        case22_summary: "China-backed espionage inside telecom carriers worldwide, reaching the systems used for court-ordered wiretaps.",
+        case23_title: "CHANGE HEALTHCARE",
+        case23_summary: "One stolen password on a portal without MFA disrupted US healthcare payments and exposed 192.7M people.",
+        case24_title: "CITRIX BLEED (CVE-2023-4966)",
+        case24_summary: "Memory leak in NetScaler gateways that handed out valid session tokens, bypassing both passwords and MFA.",
+        case25_title: "IVANTI CONNECT SECURE",
+        case25_summary: "Two chained VPN zero-days gave unauthenticated remote code execution; CISA issued an emergency directive.",
+        case26_title: "EQUIFAX BREACH",
+        case26_summary: "A known Struts flaw left unpatched for months led to one of the largest data breaches in US history.",
+        case27_title: "ECHOLEAK (CVE-2025-32711)",
+        case27_summary: "First known zero-click attack on an AI agent: one email made Microsoft 365 Copilot leak internal data."
     },
     it: {
         exit_btn: "[ DISCONNETTI ]",
@@ -77,7 +101,31 @@ const translations = {
         case14_title: "BACKDOOR XZ UTILS",
         case14_summary: "Il sofisticato attacco di ingegneria sociale pluriennale per inserire una backdoor in SSH su Linux.",
         case15_title: "TRANSIZIONE POST-QUANTUM",
-        case15_summary: "Report tecnico sulla strategia 'Harvest Now, Decrypt Later' e sulla migrazione crittografica PQC."
+        case15_summary: "Report tecnico sulla strategia 'Harvest Now, Decrypt Later' e sulla migrazione crittografica PQC.",
+        case16_title: "ATTACCO ALLA RETE UCRAINA 2015",
+        case16_summary: "Primo attacco informatico confermato a spegnere una rete elettrica: gli attaccanti hanno aperto a mano, da remoto, gli interruttori delle sottostazioni.",
+        case17_title: "INDUSTROYER / CRASHOVERRIDE",
+        case17_summary: "Primo framework malware costruito per parlare i protocolli della rete elettrica e comandare da solo gli interruttori delle sottostazioni.",
+        case18_title: "TRITON / TRISIS",
+        case18_summary: "Il primo malware costruito per manomettere i sistemi di sicurezza industriale, i controllori che evitano le esplosioni.",
+        case19_title: "NOTPETYA",
+        case19_summary: "Un wiper distruttivo travestito da ransomware, distribuito tramite l'aggiornamento di un software contabile ucraino.",
+        case20_title: "VIASAT KA-SAT / ACIDRAIN",
+        case20_summary: "Wiper per modem satellitari lanciato il primo giorno dell'invasione dell'Ucraina; i danni collaterali hanno raggiunto i parchi eolici europei.",
+        case21_title: "VOLT TYPHOON",
+        case21_summary: "Attore sostenuto dalla Cina nascosto nelle infrastrutture critiche USA con strumenti di sistema, in posizione per sabotarle in caso di crisi.",
+        case22_title: "SALT TYPHOON",
+        case22_summary: "Spionaggio sostenuto dalla Cina dentro gli operatori telefonici di tutto il mondo, fino ai sistemi usati per le intercettazioni giudiziarie.",
+        case23_title: "CHANGE HEALTHCARE",
+        case23_summary: "Una sola password rubata su un portale senza MFA ha bloccato i pagamenti sanitari USA ed esposto 192,7 milioni di persone.",
+        case24_title: "CITRIX BLEED (CVE-2023-4966)",
+        case24_summary: "Fuga di memoria nei gateway NetScaler che consegnava token di sessione validi, aggirando sia le password sia l'MFA.",
+        case25_title: "IVANTI CONNECT SECURE",
+        case25_summary: "Due zero-day della VPN concatenati davano esecuzione remota di codice senza autenticazione; CISA ha emesso una direttiva d'emergenza.",
+        case26_title: "VIOLAZIONE EQUIFAX",
+        case26_summary: "Una vulnerabilità nota di Struts lasciata senza patch per mesi ha portato a una delle più grandi violazioni di dati della storia USA.",
+        case27_title: "ECHOLEAK (CVE-2025-32711)",
+        case27_summary: "Il primo attacco zero-click noto contro un agente AI: una sola email faceva rivelare a Microsoft 365 Copilot dati interni."
     },
     es: {
         exit_btn: "[ DESCONECTAR ]",
@@ -117,7 +165,31 @@ const translations = {
         case14_title: "BACKDOOR XZ UTILS",
         case14_summary: "El sofisticado ataque de ingeniería social de varios años para crear una puerta trasera en el SSH de Linux.",
         case15_title: "TRANSICIÓN POST-CUÁNTICA",
-        case15_summary: "Informe técnico sobre la estrategia Harvest Now, Decrypt Later (HNDL) y migración PQC."
+        case15_summary: "Informe técnico sobre la estrategia Harvest Now, Decrypt Later (HNDL) y migración PQC.",
+        case16_title: "ATAQUE A LA RED UCRANIANA 2015",
+        case16_summary: "Primer ciberataque confirmado que dejó sin luz una red eléctrica: los atacantes abrieron a mano, en remoto, los interruptores de las subestaciones.",
+        case17_title: "INDUSTROYER / CRASHOVERRIDE",
+        case17_summary: "Primer framework de malware diseñado para hablar los protocolos de la red eléctrica y operar por sí solo los interruptores de las subestaciones.",
+        case18_title: "TRITON / TRISIS",
+        case18_summary: "El primer malware diseñado para manipular los sistemas de seguridad industrial, los controladores que evitan las explosiones.",
+        case19_title: "NOTPETYA",
+        case19_summary: "Un wiper destructivo disfrazado de ransomware, distribuido mediante la actualización de un software contable ucraniano.",
+        case20_title: "VIASAT KA-SAT / ACIDRAIN",
+        case20_summary: "Wiper de módems satelitales lanzado el primer día de la invasión de Ucrania; los daños colaterales alcanzaron a parques eólicos europeos.",
+        case21_title: "VOLT TYPHOON",
+        case21_summary: "Actor respaldado por China oculto en infraestructuras críticas de EE. UU. con herramientas del sistema, preparado para sabotearlas en una crisis.",
+        case22_title: "SALT TYPHOON",
+        case22_summary: "Espionaje respaldado por China dentro de operadores de telecomunicaciones de todo el mundo, hasta los sistemas de escuchas judiciales.",
+        case23_title: "CHANGE HEALTHCARE",
+        case23_summary: "Una sola contraseña robada en un portal sin MFA paralizó los pagos sanitarios de EE. UU. y expuso a 192,7 millones de personas.",
+        case24_title: "CITRIX BLEED (CVE-2023-4966)",
+        case24_summary: "Fuga de memoria en las pasarelas NetScaler que entregaba tokens de sesión válidos, eludiendo tanto contraseñas como MFA.",
+        case25_title: "IVANTI CONNECT SECURE",
+        case25_summary: "Dos días cero de la VPN encadenados daban ejecución remota de código sin autenticación; CISA emitió una directiva de emergencia.",
+        case26_title: "BRECHA DE EQUIFAX",
+        case26_summary: "Una vulnerabilidad conocida de Struts sin parchear durante meses provocó una de las mayores brechas de datos de la historia de EE. UU.",
+        case27_title: "ECHOLEAK (CVE-2025-32711)",
+        case27_summary: "El primer ataque zero-click conocido contra un agente de IA: un solo correo hacía que Microsoft 365 Copilot filtrara datos internos."
     }
 };
 
@@ -270,11 +342,143 @@ const reportDetails = {
             <strong>CONTEXT:</strong> The looming cryptographic crisis ('Q-Day') where Cryptographically Relevant Quantum Computers (CRQCs) break current public-key cryptography.<br><br>
             <strong>TECHNICAL BREAKDOWN:</strong>
             <ul>
-                <li><strong>Threat:</strong> Shor's Algorithm running on a CRQC can factor large primes, rendering RSA, ECC, and Diffie-Hellman obsolete.</li>
+                <li><strong>Threat:</strong> Shor's Algorithm running on a CRQC can factor large integers and solve discrete logarithms, rendering RSA, ECC, and Diffie-Hellman obsolete.</li>
                 <li><strong>Strategy:</strong> Nation-states are employing 'Harvest Now, Decrypt Later' (HNDL) tactics, storing encrypted traffic for future decryption.</li>
             </ul><br>
             <strong>IMPACT & EFFECTS:</strong> Total compromise of secure communications, digital signatures, and historical encrypted data.<br><br>
             <strong>RESOLUTION:</strong> NIST standardization of Post-Quantum Cryptography (PQC) algorithms (e.g., Kyber, Dilithium). Global push for cryptographic agility in enterprise systems.
+        `,
+        "case-16": `
+            <strong>CONTEXT:</strong> On 23 December 2015, intrusions at three Ukrainian regional distribution companies (oblenergos) cut power to about 225,000 customers for one to six hours. The operation is attributed to Sandworm (Russian GRU).<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Initial Access:</strong> Spear-phishing emails with macro-laden Office documents dropping BlackEnergy3, months before the attack.</li>
+                <li><strong>Execution:</strong> Harvested VPN credentials gave access to the SCADA network; the attackers drove the operators' own HMIs to open breakers remotely.</li>
+                <li><strong>Recovery Denial:</strong> Malicious firmware bricked serial-to-Ethernet converters at the substations, KillDisk wiped workstations, and call centers were flooded by a telephone denial of service.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Up to six hours of blackout in midwinter. The utilities had to switch to manual operation, sending crews out to the substations.<br><br>
+            <strong>RESOLUTION:</strong> Joint US investigation (ICS-CERT, NERC E-ISAC, SANS). Lessons: MFA on remote access, IT/OT segmentation, and manual-operation drills as part of incident response.
+        `,
+        "case-17": `
+            <strong>CONTEXT:</strong> On 17 December 2016 a transmission substation near Kyiv was de-energized, cutting roughly a fifth of the capital's power consumption for about an hour. The malware was analyzed by ESET (Industroyer) and Dragos (CrashOverride) and is attributed to Sandworm.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Payloads:</strong> Four protocol modules (IEC 60870-5-101, IEC 60870-5-104, IEC 61850, OPC DA) send legitimate commands to switches and circuit breakers: no exploit needed.</li>
+                <li><strong>Automation:</strong> A launcher fires the attack at a preset date and time; a wiper module then erases files to slow down recovery.</li>
+                <li><strong>Protection Sabotage:</strong> A DoS tool exploits CVE-2015-5374 to make Siemens SIPROTEC protective relays unresponsive.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> A short outage, but the proof that grid attacks can be automated and reused against any operator relying on these standard protocols.<br><br>
+            <strong>RESOLUTION:</strong> Operators restored service by switching to manual control. A successor, Industroyer2, was detected and stopped in Ukraine in April 2022. Lessons: monitor OT protocol traffic for anomalous commands and keep relay firmware patched.
+        `,
+        "case-18": `
+            <strong>CONTEXT:</strong> In 2017 attackers reached the Schneider Electric Triconex Safety Instrumented System (SIS) of a petrochemical plant in Saudi Arabia. Flaws in their code tripped the plant into safe shutdown in June and again in August 2017, exposing the intrusion.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Access:</strong> Phishing for initial access, then lateral movement from IT to OT; the actors were inside for almost a year before reaching the SIS engineering workstation.</li>
+                <li><strong>Payload:</strong> A framework disguised as a legitimate Triconex tool loaded an in-memory backdoor into the safety controllers' firmware.</li>
+                <li><strong>Weakness Exploited:</strong> The controllers' physical key switch had been left in PROGRAM mode, which allowed remote changes to the safety logic.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Two unplanned shutdowns. The real danger: a disabled SIS combined with an attack on the process could have caused explosions or toxic releases.<br><br>
+            <strong>RESOLUTION:</strong> The US attributed the tools to Russia's TsNIIKhM research institute and sanctioned it in 2020. Lessons: keep SIS controllers in RUN mode, isolate safety networks, and monitor engineering workstations.
+        `,
+        "case-19": `
+            <strong>CONTEXT:</strong> On 27 June 2017 a backdoored update of M.E.Doc, Ukrainian tax-accounting software, released NotPetya. It spread from Ukraine to multinationals worldwide. The US and UK attributed it to the Russian military (GRU) in 2018.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Initial Access:</strong> Supply-chain compromise of the M.E.Doc update mechanism.</li>
+                <li><strong>Propagation:</strong> EternalBlue and EternalRomance SMB exploits, plus stolen credentials reused through PsExec and WMI: even fully patched machines were infected.</li>
+                <li><strong>Payload:</strong> Encrypts the disk's file table and displays a ransom note, but no working recovery existed: in practice, a wiper.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Over $10 billion in estimated damages (Maersk, Merck, FedEx/TNT, Mondelez, Saint-Gobain). Merck alone reported about $870M in losses.<br><br>
+            <strong>RESOLUTION:</strong> In 2020 the US indicted six officers of GRU Unit 74455 (Sandworm). Lessons: treat software updates as supply-chain risk, segment flat networks, and keep offline backups.
+        `,
+        "case-20": `
+            <strong>CONTEXT:</strong> On 24 February 2022, the day Russia invaded Ukraine, tens of thousands of KA-SAT satellite modems across Europe were knocked offline. The EU attributed the attack to Russia in May 2022.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Initial Access:</strong> A misconfigured VPN appliance gave the attackers access to the trusted management segment of the KA-SAT network.</li>
+                <li><strong>Execution:</strong> Legitimate management commands, pushed to modems en masse, deployed AcidRain (a MIPS wiper identified by SentinelOne) that overwrote their flash memory.</li>
+                <li><strong>Collateral Damage:</strong> About 5,800 Enercon wind turbines in Central Europe, around 11 GW of capacity, lost remote monitoring and control.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Modems had to be physically replaced. The turbines kept generating in automatic mode, but many wind farms had no backup communication channel.<br><br>
+            <strong>RESOLUTION:</strong> Enercon restored most turbines within weeks using new satellite modems and LTE links. Lessons: a single communications dependency is a single point of failure, and edge appliances are prime targets.
+        `,
+        "case-21": `
+            <strong>CONTEXT:</strong> In February 2024 CISA, NSA and FBI (advisory AA24-038A) assessed with high confidence that the PRC state-sponsored group Volt Typhoon was pre-positioning in the IT networks of US critical infrastructure (communications, energy, transportation, water) to enable disruptive attacks in a crisis. Some footholds dated back at least five years.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Initial Access:</strong> Known or zero-day vulnerabilities in internet-facing network appliances.</li>
+                <li><strong>Stealth:</strong> Living off the land: native tools such as wmic, netsh and ntdsutil instead of malware, with the Active Directory database (NTDS.dit) extracted through Volume Shadow Copies for full domain compromise.</li>
+                <li><strong>Infrastructure:</strong> Traffic relayed through the KV-botnet, made of end-of-life SOHO routers that no longer received security patches.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> No destructive action observed, but persistent and hard-to-detect access aimed at lateral movement toward OT systems.<br><br>
+            <strong>RESOLUTION:</strong> In January 2024 a court-authorized US operation disrupted the KV-botnet. Lessons: patch edge devices first, deploy phishing-resistant MFA, and centralize logs with behavioral baselines to spot abuse of legitimate tools.
+        `,
+        "case-22": `
+            <strong>CONTEXT:</strong> Exposed in 2024 after breaches of major US carriers, Salt Typhoon is a China-backed espionage group. An August 2025 joint advisory from 13 countries described activity since at least 2021 in 80 countries, affecting over 200 US companies.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Initial Access:</strong> Known, unpatched flaws in edge devices rather than zero-days: Cisco IOS XE (CVE-2023-20198, CVE-2023-20273), Cisco Smart Install (CVE-2018-0171), Ivanti (CVE-2024-21887) and Palo Alto Networks (CVE-2024-3400).</li>
+                <li><strong>Persistence:</strong> Long-lived access to backbone, provider-edge and customer-edge routers, with configuration changes that survive routine operations.</li>
+                <li><strong>Objective:</strong> Collection of call records and communications, including access to lawful intercept (CALEA) systems used for court-authorized surveillance.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> One of the largest telecom espionage campaigns ever disclosed, extending to government, transportation, lodging and military networks.<br><br>
+            <strong>RESOLUTION:</strong> The joint international advisory named three Chinese companies linked to the operations. Lessons: router configuration integrity checks, fast patching of edge devices, and end-to-end encryption for sensitive communications.
+        `,
+        "case-23": `
+            <strong>CONTEXT:</strong> In February 2024 ALPHV/BlackCat affiliates hit Change Healthcare (UnitedHealth Group), which processes a large share of US health insurance claims.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Initial Access:</strong> On 12 February, compromised credentials were used on a Citrix remote-access portal that had no multi-factor authentication.</li>
+                <li><strong>Dwell Time:</strong> Nine days of lateral movement and data exfiltration before the ransomware was deployed on 21 February.</li>
+                <li><strong>Extortion:</strong> UnitedHealth paid a $22M ransom in Bitcoin; according to its CEO, the company did not get its data back.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Weeks of disruption for pharmacies, hospitals and claims processing. 192.7 million individuals affected: the largest healthcare breach ever reported in the US.<br><br>
+            <strong>RESOLUTION:</strong> Congressional hearings followed, and UnitedHealth enabled MFA on all its external systems. Lessons: MFA on every remote-access surface and third-party risk management for critical vendors.
+        `,
+        "case-24": `
+            <strong>CONTEXT:</strong> Critical flaw (CVSS 9.4) in Citrix NetScaler ADC and NetScaler Gateway, patched on 10 October 2023 but exploited as a zero-day since late August 2023.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Vulnerability:</strong> Unauthenticated buffer over-read that leaks appliance memory containing valid session tokens.</li>
+                <li><strong>Exploitation:</strong> The attacker replays a stolen token to take over an already authenticated session: no password and no MFA prompt.</li>
+                <li><strong>Post-Exploitation:</strong> LockBit 3.0 affiliates used the access to run scripts, move laterally and deploy ransomware.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Victims included Boeing Distribution and the US arm of ICBC, the world's largest bank. Thousands of appliances were still unpatched weeks after the fix.<br><br>
+            <strong>RESOLUTION:</strong> Patch, then terminate all active and persistent sessions: the update alone does not invalidate tokens already stolen. A joint CISA/FBI #StopRansomware advisory shared IOCs provided by Boeing.
+        `,
+        "case-25": `
+            <strong>CONTEXT:</strong> In January 2024 Volexity reported a China-nexus actor chaining two zero-days in Ivanti Connect Secure and Policy Secure VPN gateways. Mass exploitation by multiple actors followed within days.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Vulnerabilities:</strong> CVE-2023-46805 (authentication bypass, CVSS 8.2) and CVE-2024-21887 (command injection, CVSS 9.1), later joined by CVE-2024-21893 (SSRF).</li>
+                <li><strong>Exploitation:</strong> Chained together, they give unauthenticated command execution on the appliance, used to drop webshells and steal credentials.</li>
+                <li><strong>Scale:</strong> On 22 January 2024 Censys counted over 26,000 exposed gateways, 412 of them already backdoored.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Compromise of the very device meant to protect remote access. CISA warned that attackers might keep root-level persistence even after a factory reset.<br><br>
+            <strong>RESOLUTION:</strong> CISA Emergency Directive 24-01 required federal agencies to mitigate, then disconnect and rebuild affected appliances. Lessons: treat edge appliances as high-value targets, with external integrity checks and rapid patching.
+        `,
+        "case-26": `
+            <strong>CONTEXT:</strong> In 2017 attackers breached Equifax, one of the three US credit bureaus, through a public-facing dispute portal built on Apache Struts.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Vulnerability:</strong> CVE-2017-5638, an OGNL injection in Apache Struts disclosed and patched on 7 March 2017; DHS alerted Equifax the next day.</li>
+                <li><strong>Failure:</strong> The patch was never applied to the ACIS dispute portal, which attackers began exploiting in mid-May 2017.</li>
+                <li><strong>Detection Blind Spot:</strong> An expired certificate on a traffic-inspection device hid the encrypted exfiltration for 76 days, until it was renewed at the end of July.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> Personal data of about 148 million Americans exposed, plus residents of the UK and Canada.<br><br>
+            <strong>RESOLUTION:</strong> A settlement with the FTC, CFPB and US states worth up to $700 million; in 2020 the US indicted four members of China's military. Lessons: enforced patch SLAs, a complete asset inventory, and monitoring that cannot fail silently.
+        `,
+        "case-27": `
+            <strong>CONTEXT:</strong> Found by Aim Labs in January 2025 and disclosed in June 2025: a critical flaw (CVSS 9.3) in Microsoft 365 Copilot that let an external attacker exfiltrate data with a single email, without any click from the victim.<br><br>
+            <strong>TECHNICAL BREAKDOWN:</strong>
+            <ul>
+                <li><strong>Injection:</strong> Instructions hidden in an ordinary-looking email, worded as if addressed to the human reader to slip past Microsoft's cross-prompt injection (XPIA) classifiers.</li>
+                <li><strong>Trigger:</strong> When the user later asks Copilot something related, retrieval pulls the email into the context next to privileged internal data: an 'LLM scope violation'.</li>
+                <li><strong>Exfiltration:</strong> The model is induced to embed sensitive data in a link or image URL that the client loads automatically, delivering it to the attacker.</li>
+            </ul><br>
+            <strong>IMPACT & EFFECTS:</strong> No real-world exploitation was reported, but it proved that any agent reading untrusted content (email, web pages, documents) can be turned against its own user.<br><br>
+            <strong>RESOLUTION:</strong> Microsoft fixed the flaw server-side in May 2025, with no customer action required. Lessons from the OWASP Top 10 for LLM Applications: treat retrieved content as untrusted, separate trust levels, and filter model output before rendering it.
         `
     },
     it: {
@@ -425,11 +629,143 @@ const reportDetails = {
             <strong>CONTESTO:</strong> L'incombente crisi crittografica ('Q-Day') in cui i Computer Quantistici Crittograficamente Rilevanti (CRQC) violeranno l'attuale crittografia a chiave pubblica.<br><br>
             <strong>ANALISI TECNICA:</strong>
             <ul>
-                <li><strong>Minaccia:</strong> L'algoritmo di Shor in esecuzione su un CRQC può fattorizzare grandi numeri primi, rendendo obsoleti RSA, ECC e Diffie-Hellman.</li>
+                <li><strong>Minaccia:</strong> L'algoritmo di Shor in esecuzione su un CRQC può fattorizzare grandi numeri interi e risolvere il logaritmo discreto, rendendo obsoleti RSA, ECC e Diffie-Hellman.</li>
                 <li><strong>Strategia:</strong> Gli stati-nazione stanno impiegando tattiche 'Harvest Now, Decrypt Later' (HNDL), immagazzinando traffico crittografato per la decrittazione futura.</li>
             </ul><br>
             <strong>EFFETTI E IMPATTO:</strong> Compromissione totale di comunicazioni sicure, firme digitali e dati crittografati storici.<br><br>
             <strong>RISOLUZIONE:</strong> Standardizzazione NIST degli algoritmi di Post-Quantum Cryptography (PQC) (es. Kyber, Dilithium). Spinta globale per l'agilità crittografica nei sistemi aziendali.
+        `,
+        "case-16": `
+            <strong>CONTESTO:</strong> Il 23 dicembre 2015 alcune intrusioni in tre società regionali di distribuzione ucraine (oblenergo) hanno lasciato senza corrente circa 225.000 utenti per un periodo da una a sei ore. L'operazione è attribuita a Sandworm (GRU russo).<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Accesso Iniziale:</strong> Email di spear-phishing con documenti Office contenenti macro che installavano BlackEnergy3, mesi prima dell'attacco.</li>
+                <li><strong>Esecuzione:</strong> Le credenziali VPN rubate hanno dato accesso alla rete SCADA; gli attaccanti hanno usato le HMI degli operatori stessi per aprire gli interruttori da remoto.</li>
+                <li><strong>Ostacolo al Ripristino:</strong> Un firmware malevolo ha reso inutilizzabili i convertitori seriale-Ethernet nelle sottostazioni, KillDisk ha cancellato le workstation e i call center sono stati sommersi da un denial of service telefonico.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Fino a sei ore di blackout in pieno inverno. Le società hanno dovuto passare al funzionamento manuale, mandando squadre nelle sottostazioni.<br><br>
+            <strong>RISOLUZIONE:</strong> Indagine congiunta statunitense (ICS-CERT, NERC E-ISAC, SANS). Lezioni: MFA sugli accessi remoti, segmentazione IT/OT ed esercitazioni di funzionamento manuale nella risposta agli incidenti.
+        `,
+        "case-17": `
+            <strong>CONTESTO:</strong> Il 17 dicembre 2016 una sottostazione di trasmissione vicino a Kiev è stata disalimentata, togliendo per circa un'ora la corrente a circa un quinto dei consumi della capitale. Il malware è stato analizzato da ESET (Industroyer) e Dragos (CrashOverride) ed è attribuito a Sandworm.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Payload:</strong> Quattro moduli di protocollo (IEC 60870-5-101, IEC 60870-5-104, IEC 61850, OPC DA) inviano comandi legittimi a sezionatori e interruttori: nessun exploit necessario.</li>
+                <li><strong>Automazione:</strong> Un launcher avvia l'attacco a data e ora prestabilite; un modulo wiper cancella poi i file per rallentare il ripristino.</li>
+                <li><strong>Sabotaggio delle Protezioni:</strong> Uno strumento DoS sfrutta CVE-2015-5374 per rendere non responsivi i relè di protezione Siemens SIPROTEC.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Un'interruzione breve, ma la prova che gli attacchi alla rete elettrica si possono automatizzare e riutilizzare contro qualsiasi operatore che usi questi protocolli standard.<br><br>
+            <strong>RISOLUZIONE:</strong> Gli operatori hanno ripristinato il servizio passando al controllo manuale. Un successore, Industroyer2, è stato individuato e bloccato in Ucraina nell'aprile 2022. Lezioni: monitorare il traffico dei protocolli OT alla ricerca di comandi anomali e mantenere aggiornato il firmware dei relè.
+        `,
+        "case-18": `
+            <strong>CONTESTO:</strong> Nel 2017 gli attaccanti sono arrivati al Safety Instrumented System (SIS) Triconex di Schneider Electric di un impianto petrolchimico in Arabia Saudita. Errori nel loro codice hanno fatto scattare l'arresto di sicurezza dell'impianto a giugno e di nuovo ad agosto 2017, rivelando l'intrusione.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Accesso:</strong> Phishing per l'accesso iniziale, poi movimento laterale dall'IT all'OT; gli attori sono rimasti dentro quasi un anno prima di raggiungere la workstation di ingegneria del SIS.</li>
+                <li><strong>Payload:</strong> Un framework camuffato da strumento Triconex legittimo ha caricato una backdoor in memoria nel firmware dei controllori di sicurezza.</li>
+                <li><strong>Debolezza Sfruttata:</strong> Il selettore a chiave fisico dei controllori era rimasto in modalità PROGRAM, permettendo di modificare da remoto la logica di sicurezza.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Due arresti non pianificati. Il vero pericolo: un SIS disattivato insieme a un attacco al processo avrebbe potuto causare esplosioni o rilasci tossici.<br><br>
+            <strong>RISOLUZIONE:</strong> Gli USA hanno attribuito gli strumenti all'istituto di ricerca russo TsNIIKhM, sanzionandolo nel 2020. Lezioni: tenere i controllori SIS in modalità RUN, isolare le reti di sicurezza e monitorare le workstation di ingegneria.
+        `,
+        "case-19": `
+            <strong>CONTESTO:</strong> Il 27 giugno 2017 un aggiornamento compromesso di M.E.Doc, software di contabilità fiscale ucraino, ha rilasciato NotPetya. Dall'Ucraina si è propagato alle multinazionali di tutto il mondo. USA e Regno Unito lo hanno attribuito all'intelligence militare russa (GRU) nel 2018.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Accesso Iniziale:</strong> Compromissione della supply chain del meccanismo di aggiornamento di M.E.Doc.</li>
+                <li><strong>Propagazione:</strong> Exploit SMB EternalBlue ed EternalRomance, più credenziali rubate riutilizzate tramite PsExec e WMI: anche le macchine completamente aggiornate venivano infettate.</li>
+                <li><strong>Payload:</strong> Cifra la tabella dei file del disco e mostra una richiesta di riscatto, ma nessun recupero era possibile: di fatto, un wiper.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Oltre 10 miliardi di dollari di danni stimati (Maersk, Merck, FedEx/TNT, Mondelez, Saint-Gobain). Solo Merck ha dichiarato perdite per circa 870 milioni di dollari.<br><br>
+            <strong>RISOLUZIONE:</strong> Nel 2020 gli USA hanno incriminato sei ufficiali dell'Unità GRU 74455 (Sandworm). Lezioni: trattare gli aggiornamenti software come rischio di supply chain, segmentare le reti piatte e mantenere backup offline.
+        `,
+        "case-20": `
+            <strong>CONTESTO:</strong> Il 24 febbraio 2022, giorno dell'invasione russa dell'Ucraina, decine di migliaia di modem satellitari KA-SAT in tutta Europa sono andati offline. L'UE ha attribuito l'attacco alla Russia nel maggio 2022.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Accesso Iniziale:</strong> Un'appliance VPN configurata male ha dato agli attaccanti accesso al segmento di gestione fidato della rete KA-SAT.</li>
+                <li><strong>Esecuzione:</strong> Comandi di gestione legittimi, inviati in massa ai modem, hanno distribuito AcidRain (un wiper MIPS individuato da SentinelOne) che ne ha sovrascritto la memoria flash.</li>
+                <li><strong>Danni Collaterali:</strong> Circa 5.800 turbine eoliche Enercon in Europa centrale, per circa 11 GW di potenza, hanno perso il monitoraggio e il controllo remoto.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> I modem sono stati sostituiti fisicamente. Le turbine hanno continuato a produrre in modalità automatica, ma molti parchi eolici non avevano un canale di comunicazione di riserva.<br><br>
+            <strong>RISOLUZIONE:</strong> Enercon ha ripristinato la maggior parte delle turbine in poche settimane con nuovi modem satellitari e collegamenti LTE. Lezioni: un'unica dipendenza di comunicazione è un single point of failure, e le appliance perimetrali sono bersagli privilegiati.
+        `,
+        "case-21": `
+            <strong>CONTESTO:</strong> Nel febbraio 2024 CISA, NSA e FBI (advisory AA24-038A) hanno valutato con alta confidenza che il gruppo Volt Typhoon, sponsorizzato dallo stato cinese, si stava posizionando nelle reti IT delle infrastrutture critiche statunitensi (comunicazioni, energia, trasporti, acqua) per poter lanciare attacchi distruttivi in caso di crisi. Alcuni punti d'appoggio risalivano ad almeno cinque anni prima.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Accesso Iniziale:</strong> Vulnerabilità note o zero-day nelle appliance di rete esposte su internet.</li>
+                <li><strong>Furtività:</strong> Living off the land: strumenti nativi come wmic, netsh e ntdsutil al posto del malware, con il database di Active Directory (NTDS.dit) estratto tramite Volume Shadow Copy per compromettere l'intero dominio.</li>
+                <li><strong>Infrastruttura:</strong> Traffico instradato attraverso la KV-botnet, composta da router SOHO a fine vita che non ricevevano più aggiornamenti di sicurezza.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Nessuna azione distruttiva osservata, ma un accesso persistente e difficile da rilevare, finalizzato al movimento laterale verso i sistemi OT.<br><br>
+            <strong>RISOLUZIONE:</strong> Nel gennaio 2024 un'operazione statunitense autorizzata da un tribunale ha smantellato la KV-botnet. Lezioni: aggiornare per primi i dispositivi perimetrali, adottare MFA resistente al phishing e centralizzare i log con baseline comportamentali per riconoscere l'abuso di strumenti legittimi.
+        `,
+        "case-22": `
+            <strong>CONTESTO:</strong> Venuto alla luce nel 2024 dopo le violazioni dei principali operatori statunitensi, Salt Typhoon è un gruppo di spionaggio sostenuto dalla Cina. Un advisory congiunto di 13 paesi dell'agosto 2025 ne ha descritto l'attività, almeno dal 2021, in 80 paesi e contro oltre 200 aziende statunitensi.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Accesso Iniziale:</strong> Vulnerabilità note e non corrette nei dispositivi perimetrali, non zero-day: Cisco IOS XE (CVE-2023-20198, CVE-2023-20273), Cisco Smart Install (CVE-2018-0171), Ivanti (CVE-2024-21887) e Palo Alto Networks (CVE-2024-3400).</li>
+                <li><strong>Persistenza:</strong> Accesso di lunga durata ai router di backbone, provider-edge e customer-edge, con modifiche di configurazione che sopravvivono alle normali operazioni.</li>
+                <li><strong>Obiettivo:</strong> Raccolta di tabulati e comunicazioni, compreso l'accesso ai sistemi di intercettazione legale (CALEA) usati per la sorveglianza autorizzata dai tribunali.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Una delle più grandi campagne di spionaggio nelle telecomunicazioni mai rese pubbliche, estesa a reti governative, di trasporto, alberghiere e militari.<br><br>
+            <strong>RISOLUZIONE:</strong> L'advisory internazionale ha indicato tre aziende cinesi collegate alle operazioni. Lezioni: controlli di integrità delle configurazioni dei router, patch rapide dei dispositivi perimetrali e cifratura end-to-end per le comunicazioni sensibili.
+        `,
+        "case-23": `
+            <strong>CONTESTO:</strong> Nel febbraio 2024 gli affiliati di ALPHV/BlackCat hanno colpito Change Healthcare (UnitedHealth Group), che elabora gran parte delle pratiche assicurative sanitarie statunitensi.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Accesso Iniziale:</strong> Il 12 febbraio sono state usate credenziali compromesse su un portale di accesso remoto Citrix privo di autenticazione a più fattori.</li>
+                <li><strong>Tempo di Permanenza:</strong> Nove giorni di movimento laterale ed esfiltrazione di dati prima del rilascio del ransomware, il 21 febbraio.</li>
+                <li><strong>Estorsione:</strong> UnitedHealth ha pagato un riscatto di 22 milioni di dollari in Bitcoin; secondo il suo CEO, l'azienda non ha riavuto i dati.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Settimane di disservizi per farmacie, ospedali e gestione dei rimborsi. 192,7 milioni di persone coinvolte: la più grande violazione sanitaria mai registrata negli USA.<br><br>
+            <strong>RISOLUZIONE:</strong> Sono seguite audizioni al Congresso e UnitedHealth ha attivato l'MFA su tutti i sistemi esterni. Lezioni: MFA su ogni superficie di accesso remoto e gestione del rischio dei fornitori critici.
+        `,
+        "case-24": `
+            <strong>CONTESTO:</strong> Vulnerabilità critica (CVSS 9.4) in Citrix NetScaler ADC e NetScaler Gateway, corretta il 10 ottobre 2023 ma sfruttata come zero-day da fine agosto 2023.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Vulnerabilità:</strong> Lettura oltre i limiti del buffer, senza autenticazione, che espone memoria dell'appliance contenente token di sessione validi.</li>
+                <li><strong>Sfruttamento:</strong> L'attaccante riusa il token rubato per impossessarsi di una sessione già autenticata: nessuna password e nessuna richiesta MFA.</li>
+                <li><strong>Post-Sfruttamento:</strong> Gli affiliati di LockBit 3.0 hanno usato l'accesso per eseguire script, muoversi lateralmente e rilasciare ransomware.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Tra le vittime Boeing Distribution e la filiale statunitense di ICBC, la banca più grande del mondo. Migliaia di appliance erano ancora senza patch settimane dopo la correzione.<br><br>
+            <strong>RISOLUZIONE:</strong> Applicare la patch e poi chiudere tutte le sessioni attive e persistenti: l'aggiornamento da solo non invalida i token già rubati. Un advisory congiunto CISA/FBI #StopRansomware ha condiviso gli IOC forniti da Boeing.
+        `,
+        "case-25": `
+            <strong>CONTESTO:</strong> Nel gennaio 2024 Volexity ha segnalato un attore legato alla Cina che concatenava due zero-day nei gateway VPN Ivanti Connect Secure e Policy Secure. In pochi giorni è seguito lo sfruttamento di massa da parte di più attori.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Vulnerabilità:</strong> CVE-2023-46805 (bypass dell'autenticazione, CVSS 8.2) e CVE-2024-21887 (command injection, CVSS 9.1), a cui si è aggiunta poi CVE-2024-21893 (SSRF).</li>
+                <li><strong>Sfruttamento:</strong> Concatenate, permettono l'esecuzione di comandi sull'appliance senza autenticazione, usata per installare webshell e rubare credenziali.</li>
+                <li><strong>Portata:</strong> Il 22 gennaio 2024 Censys contava oltre 26.000 gateway esposti, 412 dei quali già con una backdoor.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Compromissione proprio del dispositivo che dovrebbe proteggere l'accesso remoto. CISA ha avvertito che gli attaccanti potevano mantenere la persistenza a livello root anche dopo un ripristino di fabbrica.<br><br>
+            <strong>RISOLUZIONE:</strong> La direttiva d'emergenza CISA 24-01 ha imposto alle agenzie federali di mitigare, poi disconnettere e ricostruire le appliance coinvolte. Lezioni: trattare le appliance perimetrali come bersagli di alto valore, con controlli di integrità esterni e patch rapide.
+        `,
+        "case-26": `
+            <strong>CONTESTO:</strong> Nel 2017 gli attaccanti hanno violato Equifax, una delle tre agenzie di credito statunitensi, attraverso un portale pubblico per i reclami basato su Apache Struts.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Vulnerabilità:</strong> CVE-2017-5638, una OGNL injection in Apache Struts resa pubblica e corretta il 7 marzo 2017; il DHS ha avvisato Equifax il giorno dopo.</li>
+                <li><strong>Errore:</strong> La patch non è mai stata applicata al portale reclami ACIS, che gli attaccanti hanno iniziato a sfruttare a metà maggio 2017.</li>
+                <li><strong>Punto Cieco nel Rilevamento:</strong> Un certificato scaduto su un dispositivo di ispezione del traffico ha nascosto l'esfiltrazione cifrata per 76 giorni, fino al suo rinnovo a fine luglio.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Esposti i dati personali di circa 148 milioni di americani, oltre a residenti nel Regno Unito e in Canada.<br><br>
+            <strong>RISOLUZIONE:</strong> Un accordo con FTC, CFPB e stati USA fino a 700 milioni di dollari; nel 2020 gli USA hanno incriminato quattro membri dell'esercito cinese. Lezioni: SLA di patch fatti rispettare, inventario completo degli asset e un monitoraggio che non possa guastarsi in silenzio.
+        `,
+        "case-27": `
+            <strong>CONTESTO:</strong> Scoperta da Aim Labs nel gennaio 2025 e resa pubblica nel giugno 2025: una vulnerabilità critica (CVSS 9.3) in Microsoft 365 Copilot che permetteva a un attaccante esterno di esfiltrare dati con una sola email, senza alcun clic della vittima.<br><br>
+            <strong>ANALISI TECNICA:</strong>
+            <ul>
+                <li><strong>Iniezione:</strong> Istruzioni nascoste in un'email dall'aspetto normale, scritte come se fossero rivolte al lettore umano per eludere i classificatori anti prompt injection (XPIA) di Microsoft.</li>
+                <li><strong>Innesco:</strong> Quando l'utente chiede in seguito a Copilot qualcosa di collegato, il recupero porta l'email nel contesto accanto a dati interni privilegiati: una 'LLM scope violation'.</li>
+                <li><strong>Esfiltrazione:</strong> Il modello viene indotto a inserire dati sensibili in un link o nell'URL di un'immagine che il client carica in automatico, consegnandoli all'attaccante.</li>
+            </ul><br>
+            <strong>EFFETTI E IMPATTO:</strong> Non è stato segnalato alcuno sfruttamento reale, ma ha dimostrato che qualsiasi agente che legge contenuti non fidati (email, pagine web, documenti) può essere rivolto contro il proprio utente.<br><br>
+            <strong>RISOLUZIONE:</strong> Microsoft ha corretto la falla lato server nel maggio 2025, senza azioni richieste ai clienti. Lezioni dalla OWASP Top 10 per le applicazioni LLM: trattare come non fidati i contenuti recuperati, separare i livelli di fiducia e filtrare l'output del modello prima di mostrarlo.
         `
     },
     es: {
@@ -580,11 +916,143 @@ const reportDetails = {
             <strong>CONTEXTO:</strong> La inminente crisis criptográfica ('Q-Day') en la que las computadoras cuánticas criptográficamente relevantes (CRQC) romperán la criptografía de clave pública actual.<br><br>
             <strong>ANÁLISIS TÉCNICO:</strong>
             <ul>
-                <li><strong>Amenaza:</strong> El algoritmo de Shor que se ejecuta en un CRQC puede factorizar números primos grandes, haciendo que RSA, ECC y Diffie-Hellman queden obsoletos.</li>
+                <li><strong>Amenaza:</strong> El algoritmo de Shor que se ejecuta en un CRQC puede factorizar grandes números enteros y resolver el logaritmo discreto, haciendo que RSA, ECC y Diffie-Hellman queden obsoletos.</li>
                 <li><strong>Estrategia:</strong> Los estados-nación están empleando tácticas 'Harvest Now, Decrypt Later' (HNDL), almacenando tráfico cifrado para su futura descifrado.</li>
             </ul><br>
             <strong>IMPACTO Y EFECTOS:</strong> Compromiso total de comunicaciones seguras, firmas digitales y datos cifrados históricos.<br><br>
             <strong>RESOLUCIÓN:</strong> Estandarización del NIST de algoritmos de criptografía poscuántica (PQC) (ej. Kyber, Dilithium). Impulso global para la agilidad criptográfica en los sistemas empresariales.
+        `,
+        "case-16": `
+            <strong>CONTEXTO:</strong> El 23 de diciembre de 2015, intrusiones en tres distribuidoras regionales ucranianas (oblenergos) dejaron sin electricidad a unos 225.000 clientes durante entre una y seis horas. La operación se atribuye a Sandworm (GRU ruso).<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Acceso Inicial:</strong> Correos de spear-phishing con documentos de Office con macros que instalaban BlackEnergy3, meses antes del ataque.</li>
+                <li><strong>Ejecución:</strong> Las credenciales VPN robadas dieron acceso a la red SCADA; los atacantes usaron las propias HMI de los operadores para abrir los interruptores en remoto.</li>
+                <li><strong>Bloqueo de la Recuperación:</strong> Un firmware malicioso inutilizó los convertidores serie-Ethernet de las subestaciones, KillDisk borró las estaciones de trabajo y los centros de llamadas sufrieron una denegación de servicio telefónica.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Hasta seis horas de apagón en pleno invierno. Las compañías tuvieron que pasar a operación manual, enviando equipos a las subestaciones.<br><br>
+            <strong>RESOLUCIÓN:</strong> Investigación conjunta estadounidense (ICS-CERT, NERC E-ISAC, SANS). Lecciones: MFA en el acceso remoto, segmentación IT/OT y simulacros de operación manual dentro de la respuesta a incidentes.
+        `,
+        "case-17": `
+            <strong>CONTEXTO:</strong> El 17 de diciembre de 2016 una subestación de transmisión cerca de Kiev quedó sin tensión, cortando durante cerca de una hora alrededor de una quinta parte del consumo eléctrico de la capital. El malware fue analizado por ESET (Industroyer) y Dragos (CrashOverride) y se atribuye a Sandworm.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Payloads:</strong> Cuatro módulos de protocolo (IEC 60870-5-101, IEC 60870-5-104, IEC 61850, OPC DA) envían comandos legítimos a seccionadores e interruptores: sin necesidad de exploits.</li>
+                <li><strong>Automatización:</strong> Un lanzador ejecuta el ataque en una fecha y hora prefijadas; después un módulo wiper borra archivos para frenar la recuperación.</li>
+                <li><strong>Sabotaje de Protecciones:</strong> Una herramienta DoS explota CVE-2015-5374 para dejar sin respuesta los relés de protección Siemens SIPROTEC.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Un corte breve, pero la prueba de que los ataques a la red eléctrica pueden automatizarse y reutilizarse contra cualquier operador que use estos protocolos estándar.<br><br>
+            <strong>RESOLUCIÓN:</strong> Los operadores restablecieron el servicio pasando a control manual. Un sucesor, Industroyer2, fue detectado y detenido en Ucrania en abril de 2022. Lecciones: vigilar el tráfico de protocolos OT en busca de comandos anómalos y mantener actualizado el firmware de los relés.
+        `,
+        "case-18": `
+            <strong>CONTEXTO:</strong> En 2017 los atacantes llegaron al Safety Instrumented System (SIS) Triconex de Schneider Electric de una planta petroquímica en Arabia Saudí. Errores en su código provocaron la parada de seguridad de la planta en junio y de nuevo en agosto de 2017, delatando la intrusión.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Acceso:</strong> Phishing para el acceso inicial y después movimiento lateral de IT a OT; los actores permanecieron dentro casi un año antes de llegar a la estación de ingeniería del SIS.</li>
+                <li><strong>Payload:</strong> Un framework disfrazado de herramienta legítima de Triconex cargó una puerta trasera en memoria en el firmware de los controladores de seguridad.</li>
+                <li><strong>Debilidad Explotada:</strong> El selector de llave físico de los controladores se había dejado en modo PROGRAM, lo que permitía modificar en remoto la lógica de seguridad.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Dos paradas no planificadas. El verdadero peligro: un SIS desactivado junto con un ataque al proceso podría haber causado explosiones o fugas tóxicas.<br><br>
+            <strong>RESOLUCIÓN:</strong> EE. UU. atribuyó las herramientas al instituto de investigación ruso TsNIIKhM y lo sancionó en 2020. Lecciones: mantener los controladores SIS en modo RUN, aislar las redes de seguridad y vigilar las estaciones de ingeniería.
+        `,
+        "case-19": `
+            <strong>CONTEXTO:</strong> El 27 de junio de 2017 una actualización comprometida de M.E.Doc, software ucraniano de contabilidad fiscal, liberó NotPetya. Desde Ucrania se propagó a multinacionales de todo el mundo. EE. UU. y Reino Unido lo atribuyeron a la inteligencia militar rusa (GRU) en 2018.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Acceso Inicial:</strong> Compromiso de la cadena de suministro del mecanismo de actualización de M.E.Doc.</li>
+                <li><strong>Propagación:</strong> Exploits SMB EternalBlue y EternalRomance, más credenciales robadas reutilizadas mediante PsExec y WMI: incluso los equipos totalmente parcheados quedaban infectados.</li>
+                <li><strong>Payload:</strong> Cifra la tabla de archivos del disco y muestra una nota de rescate, pero no había recuperación posible: en la práctica, un wiper.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Más de 10.000 millones de dólares en daños estimados (Maersk, Merck, FedEx/TNT, Mondelez, Saint-Gobain). Solo Merck declaró pérdidas de unos 870 millones de dólares.<br><br>
+            <strong>RESOLUCIÓN:</strong> En 2020 EE. UU. acusó a seis oficiales de la Unidad 74455 del GRU (Sandworm). Lecciones: tratar las actualizaciones de software como riesgo de cadena de suministro, segmentar las redes planas y mantener copias de seguridad offline.
+        `,
+        "case-20": `
+            <strong>CONTEXTO:</strong> El 24 de febrero de 2022, día de la invasión rusa de Ucrania, decenas de miles de módems satelitales KA-SAT de toda Europa quedaron fuera de línea. La UE atribuyó el ataque a Rusia en mayo de 2022.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Acceso Inicial:</strong> Un appliance VPN mal configurado dio a los atacantes acceso al segmento de gestión de confianza de la red KA-SAT.</li>
+                <li><strong>Ejecución:</strong> Comandos de gestión legítimos, enviados en masa a los módems, desplegaron AcidRain (un wiper MIPS identificado por SentinelOne) que sobrescribió su memoria flash.</li>
+                <li><strong>Daños Colaterales:</strong> Unas 5.800 turbinas eólicas Enercon en Europa central, alrededor de 11 GW de potencia, perdieron la monitorización y el control remoto.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Los módems tuvieron que sustituirse físicamente. Las turbinas siguieron produciendo en modo automático, pero muchos parques eólicos no tenían un canal de comunicación de respaldo.<br><br>
+            <strong>RESOLUCIÓN:</strong> Enercon restableció la mayoría de las turbinas en pocas semanas con nuevos módems satelitales y enlaces LTE. Lecciones: una única dependencia de comunicaciones es un punto único de fallo, y los appliances perimetrales son objetivos prioritarios.
+        `,
+        "case-21": `
+            <strong>CONTEXTO:</strong> En febrero de 2024 CISA, NSA y FBI (aviso AA24-038A) evaluaron con alta confianza que el grupo Volt Typhoon, patrocinado por el estado chino, se estaba posicionando en las redes IT de infraestructuras críticas de EE. UU. (comunicaciones, energía, transporte, agua) para poder lanzar ataques disruptivos en una crisis. Algunos accesos se remontaban al menos cinco años atrás.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Acceso Inicial:</strong> Vulnerabilidades conocidas o de día cero en appliances de red expuestos a internet.</li>
+                <li><strong>Sigilo:</strong> Living off the land: herramientas nativas como wmic, netsh y ntdsutil en lugar de malware, con la base de datos de Active Directory (NTDS.dit) extraída mediante Volume Shadow Copies para comprometer todo el dominio.</li>
+                <li><strong>Infraestructura:</strong> Tráfico enrutado a través de la KV-botnet, formada por routers SOHO al final de su vida útil que ya no recibían parches de seguridad.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> No se observaron acciones destructivas, pero sí un acceso persistente y difícil de detectar, orientado al movimiento lateral hacia los sistemas OT.<br><br>
+            <strong>RESOLUCIÓN:</strong> En enero de 2024 una operación estadounidense autorizada judicialmente desmanteló la KV-botnet. Lecciones: parchear primero los dispositivos perimetrales, desplegar MFA resistente al phishing y centralizar los registros con líneas base de comportamiento para detectar el abuso de herramientas legítimas.
+        `,
+        "case-22": `
+            <strong>CONTEXTO:</strong> Descubierto en 2024 tras las brechas en grandes operadores estadounidenses, Salt Typhoon es un grupo de espionaje respaldado por China. Un aviso conjunto de 13 países de agosto de 2025 describió su actividad, al menos desde 2021, en 80 países y contra más de 200 empresas estadounidenses.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Acceso Inicial:</strong> Vulnerabilidades conocidas y sin parchear en dispositivos perimetrales, no de día cero: Cisco IOS XE (CVE-2023-20198, CVE-2023-20273), Cisco Smart Install (CVE-2018-0171), Ivanti (CVE-2024-21887) y Palo Alto Networks (CVE-2024-3400).</li>
+                <li><strong>Persistencia:</strong> Acceso de larga duración a routers de backbone, provider-edge y customer-edge, con cambios de configuración que sobreviven a la operación habitual.</li>
+                <li><strong>Objetivo:</strong> Recopilación de registros de llamadas y comunicaciones, incluido el acceso a los sistemas de interceptación legal (CALEA) usados para la vigilancia autorizada judicialmente.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Una de las mayores campañas de espionaje en telecomunicaciones jamás reveladas, extendida a redes gubernamentales, de transporte, hoteleras y militares.<br><br>
+            <strong>RESOLUCIÓN:</strong> El aviso internacional conjunto señaló a tres empresas chinas vinculadas a las operaciones. Lecciones: controles de integridad de la configuración de los routers, parcheo rápido de los dispositivos perimetrales y cifrado de extremo a extremo para las comunicaciones sensibles.
+        `,
+        "case-23": `
+            <strong>CONTEXTO:</strong> En febrero de 2024 los afiliados de ALPHV/BlackCat atacaron a Change Healthcare (UnitedHealth Group), que procesa buena parte de las reclamaciones de seguros médicos de EE. UU.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Acceso Inicial:</strong> El 12 de febrero se usaron credenciales comprometidas en un portal de acceso remoto de Citrix que no tenía autenticación multifactor.</li>
+                <li><strong>Tiempo de Permanencia:</strong> Nueve días de movimiento lateral y exfiltración de datos antes del despliegue del ransomware, el 21 de febrero.</li>
+                <li><strong>Extorsión:</strong> UnitedHealth pagó un rescate de 22 millones de dólares en Bitcoin; según su CEO, la empresa no recuperó los datos.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Semanas de interrupciones para farmacias, hospitales y la tramitación de reclamaciones. 192,7 millones de personas afectadas: la mayor brecha sanitaria jamás registrada en EE. UU.<br><br>
+            <strong>RESOLUCIÓN:</strong> Hubo audiencias en el Congreso y UnitedHealth activó la MFA en todos sus sistemas externos. Lecciones: MFA en toda superficie de acceso remoto y gestión del riesgo de proveedores críticos.
+        `,
+        "case-24": `
+            <strong>CONTEXTO:</strong> Vulnerabilidad crítica (CVSS 9.4) en Citrix NetScaler ADC y NetScaler Gateway, corregida el 10 de octubre de 2023 pero explotada como día cero desde finales de agosto de 2023.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Vulnerabilidad:</strong> Lectura fuera de los límites del búfer, sin autenticación, que expone memoria del appliance con tokens de sesión válidos.</li>
+                <li><strong>Explotación:</strong> El atacante reutiliza el token robado para apoderarse de una sesión ya autenticada: sin contraseña y sin solicitud de MFA.</li>
+                <li><strong>Post-Explotación:</strong> Los afiliados de LockBit 3.0 usaron el acceso para ejecutar scripts, moverse lateralmente y desplegar ransomware.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Entre las víctimas, Boeing Distribution y la filial estadounidense de ICBC, el mayor banco del mundo. Miles de appliances seguían sin parchear semanas después de la corrección.<br><br>
+            <strong>RESOLUCIÓN:</strong> Aplicar el parche y después cerrar todas las sesiones activas y persistentes: la actualización por sí sola no invalida los tokens ya robados. Un aviso conjunto CISA/FBI #StopRansomware compartió los IOC aportados por Boeing.
+        `,
+        "case-25": `
+            <strong>CONTEXTO:</strong> En enero de 2024 Volexity informó de un actor vinculado a China que encadenaba dos días cero en las pasarelas VPN Ivanti Connect Secure y Policy Secure. En pocos días siguió la explotación masiva por parte de varios actores.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Vulnerabilidades:</strong> CVE-2023-46805 (omisión de autenticación, CVSS 8.2) y CVE-2024-21887 (inyección de comandos, CVSS 9.1), a las que se sumó después CVE-2024-21893 (SSRF).</li>
+                <li><strong>Explotación:</strong> Encadenadas, permiten ejecutar comandos en el appliance sin autenticación, algo usado para instalar webshells y robar credenciales.</li>
+                <li><strong>Alcance:</strong> El 22 de enero de 2024 Censys contaba más de 26.000 pasarelas expuestas, 412 de ellas ya con una puerta trasera.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Compromiso justo del dispositivo que debería proteger el acceso remoto. CISA advirtió de que los atacantes podían mantener persistencia a nivel root incluso tras un restablecimiento de fábrica.<br><br>
+            <strong>RESOLUCIÓN:</strong> La directiva de emergencia 24-01 de CISA obligó a las agencias federales a mitigar y después desconectar y reconstruir los appliances afectados. Lecciones: tratar los appliances perimetrales como objetivos de alto valor, con comprobaciones de integridad externas y parcheo rápido.
+        `,
+        "case-26": `
+            <strong>CONTEXTO:</strong> En 2017 los atacantes vulneraron Equifax, una de las tres agencias de crédito de EE. UU., a través de un portal público de reclamaciones basado en Apache Struts.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Vulnerabilidad:</strong> CVE-2017-5638, una inyección OGNL en Apache Struts publicada y corregida el 7 de marzo de 2017; el DHS avisó a Equifax al día siguiente.</li>
+                <li><strong>Fallo:</strong> El parche nunca se aplicó al portal de reclamaciones ACIS, que los atacantes empezaron a explotar a mediados de mayo de 2017.</li>
+                <li><strong>Punto Ciego de Detección:</strong> Un certificado caducado en un dispositivo de inspección de tráfico ocultó la exfiltración cifrada durante 76 días, hasta su renovación a finales de julio.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> Quedaron expuestos los datos personales de unos 148 millones de estadounidenses, además de residentes en Reino Unido y Canadá.<br><br>
+            <strong>RESOLUCIÓN:</strong> Un acuerdo con la FTC, la CFPB y los estados de EE. UU. de hasta 700 millones de dólares; en 2020 EE. UU. acusó a cuatro miembros del ejército chino. Lecciones: SLA de parcheo que se cumplan, inventario completo de activos y una monitorización que no pueda fallar en silencio.
+        `,
+        "case-27": `
+            <strong>CONTEXTO:</strong> Descubierta por Aim Labs en enero de 2025 y publicada en junio de 2025: una vulnerabilidad crítica (CVSS 9.3) en Microsoft 365 Copilot que permitía a un atacante externo exfiltrar datos con un solo correo, sin ningún clic de la víctima.<br><br>
+            <strong>ANÁLISIS TÉCNICO:</strong>
+            <ul>
+                <li><strong>Inyección:</strong> Instrucciones ocultas en un correo de aspecto normal, redactadas como si se dirigieran al lector humano para eludir los clasificadores contra la inyección de prompts (XPIA) de Microsoft.</li>
+                <li><strong>Activación:</strong> Cuando el usuario pregunta después a Copilot algo relacionado, la recuperación lleva el correo al contexto junto a datos internos privilegiados: una 'LLM scope violation'.</li>
+                <li><strong>Exfiltración:</strong> Se induce al modelo a insertar datos sensibles en un enlace o en la URL de una imagen que el cliente carga automáticamente, entregándolos al atacante.</li>
+            </ul><br>
+            <strong>IMPACTO Y EFECTOS:</strong> No se informó de explotación real, pero demostró que cualquier agente que lea contenido no fiable (correos, páginas web, documentos) puede volverse contra su propio usuario.<br><br>
+            <strong>RESOLUCIÓN:</strong> Microsoft corrigió el fallo en el servidor en mayo de 2025, sin que los clientes tuvieran que hacer nada. Lecciones del OWASP Top 10 para aplicaciones LLM: tratar como no fiable el contenido recuperado, separar los niveles de confianza y filtrar la salida del modelo antes de mostrarla.
         `
     }
 };
